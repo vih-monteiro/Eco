@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoViva</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header class="header">
+    <img class="logo" src="img/logo.png.jpg">
+
+    <nav class="menu">
+        <a href="#sobre">Sobre nós</a>
+        <a href="#chat">Chatbot</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section class="sobre-section" id="sobre">
+
+    <div class="sobre-texto">
+        <h2 class="sobre">Sobre nós</h2>
+        <p>
+            Sabemos que estamos em momentos de tensão devido a causa ambiental,<br>
+            por isso estamos tentando buscar a real mudança: a sua consciência.<br>
+            Somos jovens do ensino médio e buscamos fazer você refletir sobre<br>
+            a preservação da biodiversidade!
+        </p>
+    </div>
+
+    <div class="sobre-lado">
+        <div class="soldado-fixo">
+            <img src="img/soldadinho.jpeg">
+            <p id="frase-do-dia"></p>
+        </div>
+    </div>
+
+</section>
+
+<section class="chat-section" id="chat">
+
+    <h2 class="titulo">Chatbot</h2>
+
+    <div class="chat-area">
+
+        <div class="chatbot-container">
+            <div class="chat-header">Chatbot</div>
+
+            <div class="chat-messages" id="chat">
+                <p><strong>Bot:</strong> Olá! Seja Bem-vindo a Ecoviva</p>
+                <p><strong>Bot:</strong> Escolha:<br>
+                1-Práticas Sustentáveis.<br>
+                2-Programas Ambientais.<br>
+                3-Denúncias.</p>
+            </div>
+
+            <div class="chat-input">
+                <input type="text" id="messagem" placeholder="Digite..">
+                <button onclick="Message()">Enviar</button>
+            </div>
+        </div>
+
+        <div class="robo">
+            <img src="img/chat-removebg-preview.png">
+            <div class="balao">Como posso ajudar?</div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="catalogo" id="catalogo">
+
+    <h2 class="title">Catálogo</h2>
+
+    <div class="cards-geral">
+
+        <a href="card1.html" class="container">
+    <img class="icons" src="img/sustental-removebg-preview.png">
+    <h2 class="txt">Unidades de conservação</h2>
+</a>
+
+<a href="card2.html" class="container">
+    <img class="icons" src="img/especie-removebg-preview.png">
+    <h2 class="txt">Espécies ameaçadas</h2>
+</a>
+
+<a href="card3.html" class="container">
+    <img class="icons" src="img/uc-removebg-preview.png">
+    <h2 class="txt">Projetos sustentáveis</h2>
+</a>
+
+    </div>
+
+</section>
+
+<footer class="rodape" id="contato">
+    <p>&copy; 2025 EcoViva</p>
+    <p>@EcoViva_CE</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
